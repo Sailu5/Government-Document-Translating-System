@@ -1,0 +1,12 @@
+streamlit==1.38.0
+pytesseract==0.3.13
+pillow==10.4.0
+openai-whisper==20231117
+langchain==0.3.1
+piper-tts==1.2.0
+gtts==2.5.3
+torch==2.4.1
+transformers==4.45.2
+PyPDF2==3.0.1
+python-multipart==0.0.9
+sentencepiece==0.2.0

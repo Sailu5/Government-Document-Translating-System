@@ -1,0 +1,9 @@
+indictrans2_model/
+datasets/
+chroma_db/
+chroma_db_new/
+myenv/
+__pycache__/
+*.pyc
+.streamlit/
+temp/
